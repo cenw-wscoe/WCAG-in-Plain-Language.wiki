@@ -1,5 +1,3 @@
-# FAQ section
-
 ## What makes an answer as "verified"?
 Answers marked as verified mean that they were read and confirmed accurate by a second person, someone certified as Web Accessibility Specialist (or equivalent).
 
